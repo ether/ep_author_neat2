@@ -122,7 +122,10 @@ const outerInit = (outerDynamicCSS) => {
   const x$ = outerDynamicCSS.selectorStyle('#sidedivinner.authorColors > div');
   x$.borderRight = 'solid 5px transparent';
   // Keep the author name and the line number on one row. A long name used to
-  // wrap and push its line number down over the next one (#110).
+  // wrap and push its line number down over the next one (#110). As a flex row
+  // the name shrinks first, so the number stays visible in a narrow gutter.
+  x$.display = 'flex';
+  x$.justifyContent = 'flex-end';
   x$.whiteSpace = 'nowrap';
   x$.overflow = 'hidden';
   const y$ = outerDynamicCSS.selectorStyle('#sidedivinner.authorColors > div.concise::before');
@@ -132,9 +135,10 @@ const outerInit = (outerDynamicCSS) => {
   z$.textTransform = 'capitalize';
   z$.textOverflow = 'ellipsis';
   z$.overflow = 'hidden';
-  z$.display = 'inline-block';
+  z$.display = 'block';
+  z$.flex = '0 1 auto';
+  z$.minWidth = '0';
   z$.maxWidth = '120px';
-  z$.verticalAlign = 'top';
   return init = true;
 };
 
