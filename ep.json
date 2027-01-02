@@ -8,6 +8,9 @@
         "aceSetAuthorStyle": "ep_author_neat2/static/js/index",
         "aceEditEvent": "ep_author_neat2/static/js/index",
         "acePostWriteDomLineHTML": "ep_author_neat2/static/js/index"
+      },
+      "hooks": {
+        "eejsBlock_timesliderStyles": "ep_author_neat2/index"
       }
     }
   ]

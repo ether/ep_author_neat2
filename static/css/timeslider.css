@@ -1,0 +1,8 @@
+/* History mode. In the live editor every line of the author gutter has a
+   5px border on the right, which makes the gutter 5px wider. The live
+   editor colours that border with the line's main author; here it only
+   needs to take the same room, so it stays transparent and the text sits
+   where the live editor has it instead of moving sideways. */
+#sidedivinner.authorColors > div {
+  border-right: solid 5px transparent;
+}
